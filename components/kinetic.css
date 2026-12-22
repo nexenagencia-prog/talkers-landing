@@ -69,3 +69,12 @@ html{scroll-behavior:smooth;scroll-padding-top:76px}
 .talk .wideMenu{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);display:flex;gap:32px;z-index:12;background:none;color:white;font:500 13px Manrope,Arial,sans-serif;text-transform:uppercase}
 .talk .wideMenu a:hover{opacity:.65}
 @media(min-width:810px){.talk #top .framer-1izaqsm{background:linear-gradient(transparent 45%,#0d0d0d 100%),url('/visual/art0.webp') center/cover}.talk #top .framer-9frzy2{display:none!important}}
+/* Contratação abaixo da foto */
+.talk #palestrantes .framer-afo26f{height:auto!important;min-width:0}
+.talk #palestrantes .framer-wkti4g-container{display:flex!important;flex-direction:column;height:auto!important;width:100%;gap:0}
+.talk #palestrantes [data-person]{height:auto!important;flex:1 1 auto}
+.talk #palestrantes .hire{position:static;display:block;align-self:stretch;margin:0 10px 14px;text-align:center;color:#111;background:#fafafa;font-size:13px;line-height:20px;padding:10px}
+.talk #palestrantes .hire:hover{background:#bcffcd}
+.talk .kt-dialog:has(.kt-profile){padding-top:52px}
+.talk .kt-dialog:has(.kt-profile) .kt-close{top:7px}
+.talk .kt-profile>img{max-width:100%;object-position:center 15%}
