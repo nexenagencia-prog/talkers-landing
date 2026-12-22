@@ -5,7 +5,7 @@ import {createPortal} from 'react-dom';
 import markup from './visual.json';
 import {speakers} from '../lib/speakers';
 const themes=[['Vendas','Conexão que converte','Conversas sobre negociação, influência e relacionamento.'],['Branding','Marcas que deixam marca','Posicionamento, percepção e construção de valor.'],['Comunicação','Ideias que encontram voz','Clareza, presença e conexão com diferentes públicos.'],['Performance','Evolução em movimento','Disciplina, consistência e superação de desafios.'],['Marketing','Atenção que vira valor','Estratégias para aproximar marcas e pessoas.'],['Liderança','Pessoas que movem pessoas','Cultura, gestão e desenvolvimento de equipes.']];
-const themePhotos={Vendas:'/speakers/rodrigo-cardoso.webp',Branding:'/speakers/eduardo-heluany.webp',Comunicação:'/speakers/fernando-freitas.webp',Performance:'/speakers/tathi-deandhela.webp',Marketing:'/speakers/fernando-miranda.webp',Liderança:'/speakers/marcio-giacobelli.webp'};
+const themePhotos={Vendas:'/speakers/rodrigo-cardoso.webp',Branding:'/speakers/eduardo-heluany.webp',Comunicação:'/speakers/fernando-freitas.webp',Performance:'/speakers/tathi-deandhela.webp',Marketing:'/speakers/fernando-miranda-dsx.jpg',Liderança:'/speakers/marcio-giacobelli.webp'};
 
 const Layout=memo(function Layout(){return <div dangerouslySetInnerHTML={{__html:markup}}/>});
 const whatsapp=text=>'https://wa.me/5551985402367?text='+encodeURIComponent(text);
